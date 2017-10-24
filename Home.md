@@ -5,3 +5,5 @@ Welcome to the sphere wiki!
 [Описание и требования](https://docs.google.com/document/d/1ieG7rWKUufFe8sp3aoMFPaQJcLduXa3XpWjFMGOFYHE/edit?usp=sharing)
 
 [Устав проекта](https://docs.google.com/document/d/1XZ7ecnsd1umu5pi5b-Xl6eHncgeBHDg41agNibxyxf4/edit?usp=sharing)
+
+[Риски](https://docs.google.com/spreadsheets/d/1OFxH7114DoFKBlw7LUKO3ri-AYn7DAzkqtRb-6skvzY/edit#gid=0)
