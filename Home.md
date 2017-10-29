@@ -7,3 +7,5 @@ Welcome to the sphere wiki!
 [Устав проекта](https://docs.google.com/document/d/1XZ7ecnsd1umu5pi5b-Xl6eHncgeBHDg41agNibxyxf4/edit?usp=sharing)
 
 [Риски](https://docs.google.com/spreadsheets/d/1OFxH7114DoFKBlw7LUKO3ri-AYn7DAzkqtRb-6skvzY/edit#gid=0)
+
+[Диаграмма Гантта](https://drive.google.com/file/d/0B7MtUhGKVg9bNmJwTkFFX05Vemc/view?usp=sharing)
