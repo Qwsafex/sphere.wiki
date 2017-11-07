@@ -9,3 +9,5 @@ Welcome to the sphere wiki!
 [Риски](https://docs.google.com/spreadsheets/d/1OFxH7114DoFKBlw7LUKO3ri-AYn7DAzkqtRb-6skvzY/edit#gid=0)
 
 [Диаграмма Гантта](https://drive.google.com/file/d/18qPpD74Eyvzbn18egVKCg69a5t2NRM7L/view?usp=sharing)
+
+[Бюджет](https://docs.google.com/document/d/1IPhOubdnZDXpWol855NPyQ4DqLyX1o2XWyKfkTR8zqk/edit?usp=sharing)
