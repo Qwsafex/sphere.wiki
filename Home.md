@@ -11,3 +11,5 @@ Welcome to the sphere wiki!
 [Диаграмма Гантта](https://drive.google.com/file/d/18qPpD74Eyvzbn18egVKCg69a5t2NRM7L/view?usp=sharing)
 
 [Бюджет](https://docs.google.com/document/d/1IPhOubdnZDXpWol855NPyQ4DqLyX1o2XWyKfkTR8zqk/edit?usp=sharing)
+
+[Поток экранов] (https://drive.google.com/file/d/1Hv9SdQWlMYtgrvRC1QJBt2QMGj8233IU/view?usp=sharing)
