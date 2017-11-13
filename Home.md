@@ -12,4 +12,4 @@ Welcome to the sphere wiki!
 
 [Бюджет](https://docs.google.com/document/d/1IPhOubdnZDXpWol855NPyQ4DqLyX1o2XWyKfkTR8zqk/edit?usp=sharing)
 
-[Поток экранов] (https://drive.google.com/file/d/1Hv9SdQWlMYtgrvRC1QJBt2QMGj8233IU/view?usp=sharing)
+[Поток экранов](https://drive.google.com/file/d/1Hv9SdQWlMYtgrvRC1QJBt2QMGj8233IU/view?usp=sharing)
