@@ -14,4 +14,4 @@ Welcome to the sphere wiki!
 
 [Поток экранов](https://drive.google.com/file/d/1Hv9SdQWlMYtgrvRC1QJBt2QMGj8233IU/view?usp=sharing)
 
-[Макеты страниц](https://preview.uxpin.com/4918d463a32301ddaba9120041fae801796cae2b#/pages/77256570)
+[Макеты страниц](https://preview.uxpin.com/4918d463a32301ddaba9120041fae801796cae2b#/pages/77256432)
