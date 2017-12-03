@@ -15,3 +15,5 @@ Welcome to the sphere wiki!
 [Поток экранов](https://drive.google.com/file/d/1Hv9SdQWlMYtgrvRC1QJBt2QMGj8233IU/view?usp=sharing)
 
 [Макеты страниц](https://drive.google.com/file/d/1xY24CLcOkxjFNQ7kDLNrGdtc2X2CwGfo/view?usp=sharing)
+
+[План тестирования](https://docs.google.com/document/d/1pOLFimcNYk8dp9QOg-og9mGEYogKfxp-ShfkPWe-mAw/edit?usp=sharing)
